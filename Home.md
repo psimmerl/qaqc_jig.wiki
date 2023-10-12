@@ -9,7 +9,7 @@ Discussed BTL and the modules, Kai showed us how to use the QAQC jig/gui and wha
 ## Possible tasks/projects
 
 ### Short Term
-- ❗Read-the-docs wiki or similar (could use Github pages/wiki)
+- ❗Read-the-docs wiki or similar (Github pages/wiki for now)
 - ❗Gluing tests in different humidity
 	- Glue two pieces of glass with similar dimensions to the LYSO and SiPM at varied humidity. Measure the force is takes to pull the pieces apart after different curing times.  
 - ❗Make analysis faster
@@ -20,8 +20,8 @@ Discussed BTL and the modules, Kai showed us how to use the QAQC jig/gui and wha
 	- Improve integrations
 - Excess noise factor (ENF) to compare theoretical width of photoelectron peak and what we observe (jason's suggestion)
 - Geant4 simulations of LYSO & SiPM
-- Source used to characterize (LYSO vs sodium, cesium)
-	- Add stepper motor back if we don't use LYSO
+- Decide on what source will be used to characterize (LYSO vs sodium, cesium)
+	- Add stepper motor back if we don't use LYSO?
 - Maybe see if we could do simultaneous fit on multiple histograms to find leakage
 
 ### Long Term
