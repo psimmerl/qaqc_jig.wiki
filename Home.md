@@ -4,7 +4,7 @@
 # 2023-10-11 Meeting
 Paul Simmerling, Kai Svenson, Alex Albert, Zichun Hao, Thomas Sievert
 
-Discussed BTL and the modules, Kai showed us how to use the QAQC jig/gui and what the settings we can change are (bias, over-voltage, software trigger, hardware trigger, etc), Kai also briefly showed us what he did this summer, talked about SPE and LYSO measurements, had a discussion on possible projects we need to do for commissioning. 
+Discussed BTL and the modules, Kai showed us how to use the QAQC jig/gui and what the settings we can change are (bias, over-voltage, software trigger, hardware trigger, etc), Kai also briefly showed us what he did this summer, talked about SPE and LYSO measurements, looked at the plots from the new modules glued on 2023-10-04 at Caltech, had a discussion on possible projects we need to do for commissioning. 
 
 ## Possible tasks/projects
 
