@@ -1,4 +1,36 @@
-Welcome to the qaqc_jig wiki!
+# Caltech Barrel Timing Layer Gluing Tests and Commission Wiki
 
 ---
-# Minutes
+# 2023-10-11 Meeting
+Paul Simmerling, Kai Svenson, Alex Albert, Zichun Hao, Thomas Sievert
+
+Discussed BTL and the modules, Kai showed us how to use the QAQC jig/gui and what the settings we can change are (bias, over-voltage, software trigger, hardware trigger, etc), Kai also briefly showed us what he did this summer, talked about SPE and LYSO measurements, had a discussion on possible projects we need to do for commissioning. 
+
+## Possible tasks/projects
+
+### Short Term
+- ❗Read-the-docs wiki or similar (could use Github pages/wiki)
+- ❗Gluing tests in different humidity
+	- Glue two pieces of glass with similar dimensions to the LYSO and SiPM at varied humidity. Measure the force is takes to pull the pieces apart after different curing times.  
+- ❗Make analysis faster
+	- Parallelize (this might be fairly simple... channel structure lends itself to being parallelized)
+		- First step could be doing the integrations in parallel
+		- If done per channel ~32x speed up
+	- Optimize hardware delays (currently hardcoded to a semi-arbitrary value that kai found worked)
+	- Improve integrations
+- Excess noise factor (ENF) to compare theoretical width of photoelectron peak and what we observe (jason's suggestion)
+- Geant4 simulations of LYSO & SiPM
+- Source used to characterize (LYSO vs sodium, cesium)
+	- Add stepper motor back if we don't use LYSO
+- Maybe see if we could do simultaneous fit on multiple histograms to find leakage
+
+### Long Term
+- Gluing
+	- Maybe come up with a way to visually inspect glue
+	- Need plastic scraper for spreading glue
+- Develop QAQC procedure and cuts
+	- "Good" vs "Bad" module
+- Website needs multiple source options (instead of *just* LYSO)
+- Create miniature commissioning setup with FEE
+- How do we incorporate BTL into the trigger system
+- Further R&D work for scintillator (shape, size, material, etc) and SiPM (pad size, resolution, etc)
