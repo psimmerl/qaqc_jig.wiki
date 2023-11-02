@@ -1,4 +1,4 @@
-# Barrel Timing Layer (BTL) Gluing Tests and Commissioning
+# CMS Barrel Timing Layer (BTL) Gluing Tests & Commissioning @ Caltech
 
 ---
 # 2023-10-11 Meeting
