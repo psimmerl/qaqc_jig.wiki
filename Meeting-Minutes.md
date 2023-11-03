@@ -1,7 +1,3 @@
-# Meeting Minutes
-Minutes for the weekly Caltech BTL thursday meetings
-
----
 # November 2023
 ## 2023-11-01
 Discussed light yield vs bar, measuring glue width and comparing to light yield. Milano group has a way to decorrelate their test setup so there are no systematic errors (or the systematic errors the same across all channels?). Visitor (name sp?) coming 2023/11/7 for a day and will has a good setup for diagnosing LYSO crystals, need to test this setup and learn how to use it. Tray assembly workshop during CMS week (2023/12/4-2023/12/8) at CERN. 
